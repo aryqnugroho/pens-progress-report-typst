@@ -1,0 +1,10 @@
+# Hasil kompilasi lokal
+main.pdf
+*.pdf
+!figures/*.pdf
+
+# Berkas sementara sistem
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+[package]
+name = "pens-progress-report-typst"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["aryqnugroho <https://github.com/aryqnugroho>"]
+license = "MIT"
+description = "Template Laporan Progres Proyek Akhir PENS (A4, satu sisi) berbasis Typst lengkap dengan contoh bab, aset, dan panduan AI Agent."
+repository = "https://github.com/aryqnugroho/pens-progress-report-typst"
+keywords = [
+  "PENS",
+  "Politeknik Elektronika Negeri Surabaya",
+  "progres proyek akhir",
+  "laporan progres",
+  "Typst",
+  "Indonesia",
+]
+categories = ["report"]
+disciplines = ["engineering"]
+compiler = "0.11.0"
+
+[template]
+path = "."
+entrypoint = "main.typ"
+thumbnail = "previews/preview-showcase.png"
